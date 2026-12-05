@@ -1,7 +1,7 @@
 {
   "versionCode": 54,
   "versionName": "1.53",
-  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/2e37a9e776e70918be3c08a7a34efd38a24783fc/docs/P4B.apk",
+  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/f9977515b9c3aa0e2633a702b75a06f20f761b9c/docs/P4B.apk",
   "apkSha256": "dd449d2c1efecdf3a8137bce98c72e8b786f0dbb9f5cc9749f958149c263571e",
   "apkSizeBytes": 69118026,
   "releaseNotes": "Updates now come from polishforbeginners.com, with GitHub as a backup, so word list and app updates keep working when the website moves. Your progress is kept."
