@@ -1,0 +1,9 @@
+{
+  "dataVersion": 13,
+  "phraseCount": 3274,
+  "phrasesUrl": "https://api.github.com/repos/lida0407/Polish4Beginners-for-English-speakers/contents/docs/phrases.json?ref=main",
+  "phrasesSiteUrl": "https://polishforbeginners.com/phrases.json",
+  "phrasesSha256": "577c9c97d11213c3ae92a30ee6b2b38a169f2f1813652ab19334c71a6410f919",
+  "phrasesSizeBytes": 964286,
+  "releaseNotes": "Fixes 89 cards where an old import split a phrase between the word and its example. No cards added or removed; your progress is kept."
+}
