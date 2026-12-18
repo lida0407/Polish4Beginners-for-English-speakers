@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "1.53",
-  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/f9977515b9c3aa0e2633a702b75a06f20f761b9c/docs/P4B.apk",
-  "apkSha256": "dd449d2c1efecdf3a8137bce98c72e8b786f0dbb9f5cc9749f958149c263571e",
-  "apkSizeBytes": 69118026,
-  "releaseNotes": "Updates now come from polishforbeginners.com, with GitHub as a backup, so word list and app updates keep working when the website moves. Your progress is kept."
+  "versionCode": 55,
+  "versionName": "1.54",
+  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/acb48f6df84b0c9ac3b7435efc97f58ea834588e/docs/P4B.apk",
+  "apkSha256": "111dee2f7d0b4bccab78c82757385cfd80e2ea3b3f2216e804acbd203efe463a",
+  "apkSizeBytes": 69134391,
+  "releaseNotes": "New Videos screen under More: the Alex and Pani Zofia story episodes, and 30 Polish Pairs shorts with pictures, topics, examples and a practice question. Your progress is kept."
 }
