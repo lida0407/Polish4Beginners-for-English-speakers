@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "1.61",
-  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/73943bc4b40b9ff0e75fece056ac5ef9e6ec89cc/docs/P4B.apk",
-  "apkSha256": "eeb05a3beaf148de0d3c6f6a68df22f31f162232973d3f5dc4ee245751a5ba5e",
-  "apkSizeBytes": 22017373,
-  "releaseNotes": "21 new neighbours in the city and its rooms: tap them and they talk to you, each with their own voice. The city comes back by itself if the phone drops the 3D picture. Your progress is kept."
+  "versionCode": 59,
+  "versionName": "1.62",
+  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/bff52051c695e8a12f6dedabd55804de790666e4/docs/P4B.apk",
+  "apkSha256": "9969694481b5e4714590b4906f1fcdb9f4ae132db6dd00a36f9fa5f655cecd1e",
+  "apkSizeBytes": 22074122,
+  "releaseNotes": "Neighbours now ask you for things: shop for them in Polish and earn coins. Three goal cards show what to do next. New: full screen, pinch to zoom, sign in with Google, everyday greetings and questions, and all voices at the same loudness. Your progress is kept."
 }
