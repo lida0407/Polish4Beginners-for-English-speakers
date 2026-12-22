@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "1.55",
-  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/6c65150b3a793676fef6ea31fb17fad941991c88/docs/P4B.apk",
-  "apkSha256": "9ce2eebdd03c4cd5e27be493515a854820345e78432e1d70dd0a301d17c25961",
-  "apkSizeBytes": 19977988,
-  "releaseNotes": "A much smaller app: the download is now 20 MB instead of 69 MB, with every feature still there. Your progress is kept."
+  "versionCode": 57,
+  "versionName": "1.60",
+  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/f7a895d716f7aee7961937ef0ec1066d65d850ca/docs/P4B.apk",
+  "apkSha256": "82039420993ca78cd624a2207559419cfdc50abbbe71e5ea5d46cc9aab97de80",
+  "apkSizeBytes": 21926020,
+  "releaseNotes": "A new app: walk through a 3D Polish town, go into 50 rooms and learn 1,551 more words. Also in German, Chinese, Vietnamese and Turkish. Your progress is kept."
 }
