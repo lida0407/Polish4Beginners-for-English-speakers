@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "1.60",
-  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/f7a895d716f7aee7961937ef0ec1066d65d850ca/docs/P4B.apk",
-  "apkSha256": "82039420993ca78cd624a2207559419cfdc50abbbe71e5ea5d46cc9aab97de80",
-  "apkSizeBytes": 21926020,
-  "releaseNotes": "A new app: walk through a 3D Polish town, go into 50 rooms and learn 1,551 more words. Also in German, Chinese, Vietnamese and Turkish. Your progress is kept."
+  "versionCode": 58,
+  "versionName": "1.61",
+  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/73943bc4b40b9ff0e75fece056ac5ef9e6ec89cc/docs/P4B.apk",
+  "apkSha256": "eeb05a3beaf148de0d3c6f6a68df22f31f162232973d3f5dc4ee245751a5ba5e",
+  "apkSizeBytes": 22017373,
+  "releaseNotes": "21 new neighbours in the city and its rooms: tap them and they talk to you, each with their own voice. The city comes back by itself if the phone drops the 3D picture. Your progress is kept."
 }
