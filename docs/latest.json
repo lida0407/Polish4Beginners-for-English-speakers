@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "1.62",
-  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/bff52051c695e8a12f6dedabd55804de790666e4/docs/P4B.apk",
-  "apkSha256": "9969694481b5e4714590b4906f1fcdb9f4ae132db6dd00a36f9fa5f655cecd1e",
-  "apkSizeBytes": 22074122,
-  "releaseNotes": "Neighbours now ask you for things: shop for them in Polish and earn coins. Three goal cards show what to do next. New: full screen, pinch to zoom, sign in with Google, everyday greetings and questions, and all voices at the same loudness. Your progress is kept."
+  "versionCode": 60,
+  "versionName": "1.63",
+  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/578b1ab014b3be1544f3229ae2d3b0dc56bf0146/docs/P4B.apk",
+  "apkSha256": "634181c3db58360cdfd3ef76da0a4db41663c3a649ceacad81207a956e442e8c",
+  "apkSizeBytes": 22188653,
+  "releaseNotes": "Your own flat: buy furniture with coins and place it with Polish phrases. Make friends with 27 neighbours: talk, bring presents, invite them home. Earn coins by working in shops: say the price in Polish and give change. A wallet shows what you earn and save for. Your progress is kept."
 }
