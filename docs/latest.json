@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "1.64",
-  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/b38fbcf964778bfd8d3ee86acc25eb09a998374f/docs/P4B.apk",
-  "apkSha256": "8440d20be30588e1eda2e796d7c75d229667ed61f59a15e3e9caf5dd3a004d60",
-  "apkSizeBytes": 26738039,
-  "releaseNotes": "New: talk with the consul. Practise the Karta Polaka interview by typing your own answers in Polish, A1 to B2, with spoken questions and corrections. The sound of the talk needs the internet. Your progress is kept."
+  "versionCode": 62,
+  "versionName": "1.65",
+  "apkUrl": "https://raw.githubusercontent.com/lida0407/Polish4Beginners-for-English-speakers/8ce88369a9bf198f43298a28c9e176e96838ba98/docs/P4B.apk",
+  "apkSha256": "83721c226feb4ed90a8c31b75a7d169ee2afcabebd47ff67780f17277cacc6a2",
+  "apkSizeBytes": 26902331,
+  "releaseNotes": "New: a bigger city. Twelve new streets with 48 shops and houses, 108 families at their doors and about 2,850 words to learn. The town opens faster, and the talk with the consul needs less memory and has one sound switch. Your progress is kept."
 }
